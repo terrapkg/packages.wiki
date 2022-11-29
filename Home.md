@@ -10,7 +10,11 @@ To get started, visit the following page: [[Installing Terra on your system]]
 
 [Terra Home Page](https://terra.fyralabs.com/)
 
+[Repology Page](https://repology.org/repository/terra_37)
+
 [Andaman Build Toolchain](https://github.com/FyraLabs/anda)
+
+[Subatomic](https://github.com/FyraLabs/subatomic)
 
 [FyraLabs](https://fyralabs.com/)
 
