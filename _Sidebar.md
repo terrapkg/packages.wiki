@@ -1,4 +1,3 @@
-### [Andaman](https://github.com/FyraLabs/anda)
-### [Subatomic](https://github.com/FyraLabs/subatomic)
-### [Ultramarine Linux](https://ultramarine-linux.org/)
-### [FyraLabs](https://fyralabs.com/)
+#### [Repology Page](https://repology.org/repository/terra_37)
+#### [Ultramarine Linux](https://ultramarine-linux.org/)
+#### [FyraLabs](https://fyralabs.com/)
