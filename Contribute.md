@@ -1,0 +1,126 @@
+# Contributing to Terra Repository
+
+Thanks for contributing to Terra!
+Terra is specifically designed to be as *package-maintainer-friendly*as possible -- you
+don't need to know everything about the infrastructure to create a package for Terra!
+See the following guide for creating a new package yourself. Quick and easy.
+
+It's also ok to **suggest packages** to include into Terra, though it might take a while. (We're busy!)
+
+Remember, it takes effort to create a package. If you ever need help, hop into
+[our Discord server](https://discord.gg/5fdPuxTg5Q) and we will try to help you.
+
+## Creating a package
+### Before you begin...
+- Make sure the package name is not taken by other packages in Fedora repositories.
+
+### Preparation
+- Install [Andaman] on your system and its mock configs
+  - `sudo dnf install anda anda-mock-configs` via Terra
+  - anda is also available via rust crates.io
+- Find the source of the packages you are adding, preferably a URL to a `.tar.gz` archive
+  - multiple archives is ok
+  - non `.tar.gz` archives are also ok, but might require additional build dependencies
+  - we also prefer archives from Github repositories. If not, other git repositories (Gitlab, Gitea, etc.) are ok
+
+### Writing sources
+- After you've forked/cloned Terra (this repo),
+  check for existing directories in `anda/`
+  for the corresponding category your package belongs to
+  - If it doesn't belong to any, go to `anda/`
+- Create a folder named after the package name.
+  - e.g. you are creating a font package `lovelyfonttype`. Create `anda/fonts/lovelyfonttype`
+  - A Pantheon DE package goes into `anda/desktops/elementary/`.
+- Inside the folder, create `anda.hcl` and `<packagename>.spec`
+  - note: font packages in Fedora repos should end with `-fonts`,
+    i.e. the folder name is `lovelyfonttype` but your spec file should be `lovelyfonttype-fonts.spec`
+  - The name of the folder name actually is just for identifications for Terra package maintainers.
+    What matters is that the spec file name must match with the package name defined in the spec file later.
+    This is a Fedora `mock` limitation.
+- Edit `anda.hcl`, which tells [Andaman] how to build the package:
+```hcl
+project "pkg" {
+    rpm {
+        spec = "<packagename>.spec"
+    }
+}
+```
+- Edit the spec file.
+  - It is a custom file format for RPM packages.
+  - This [RPM Packaging Guide] might help newbies with no prior experiences with RPM specs.
+  - This [Spec file format] docs goes into the details of the spec file format.
+
+#### Editing the Spec file
+> TIP: Check out other spec files for other packages for some examples ;)
+
+In general, you should state the name and the latest version of the package first.
+- Use `Release: %autorelease` unless you know what you are doing
+- The `License` field is required. If you don't know the license,
+  check its repository page for the license file,
+  or check other package repositories (such as the AUR) if it already exists there
+- State its dependencies with `Requires`
+- You will build the package. Add the `BulidRequires` packages for the build dependencies
+  They are packages that you need during the build, but not for systems installing the package
+- It is recommended to add `URL`
+- Add `Source0` or `Source1` or more.
+  These preambles should link to a compressed file (preferably `tar`) and will be extracted during `%prep`
+  You should've had the link prepared during [[#preparation]] :3 
+- Add a new line `%prep`
+  - The source file will be automatically downloaded and
+    extracted with `%autosetup -n <root dir name in tar file>` inside `%prep`.
+    Check out `blackbox-terminal.spec` as an example
+  - If it is not a tar archive, extract the file manually with a command.
+    See `authy.spec` as an example (`unsquashfs`)
+- Inside `%build`, you might need to build the package.
+  `%meson` and `%cmake` is supported.
+  Check out `blackbox-terminal` or `prismlauncher`
+  - if not, manually state the command
+- Copy, move, install files or add symlinks in `%install`
+- List out all the files to be included inside `%files`
+  - Use `%doc` to state the README file (if it exists)
+  - Use `%license` to state the COPYING or LICENSE file (if it exists)
+  - TIP: If you are unsure about the files to install, run the build first.
+    `mock` will show you the files not packaged but installed via an error
+- Add `%changelog` (message preferrably "Initial Package")
+
+## Building
+- Having anda installed, run the following command:
+```sh
+anda build -c anda-37-x86_64 anda/fonts/lovelyfonttype-fonts/pkg
+```
+  - You don't need to create `pkg`. It's not supposed to exist
+  - Modify the architecture to match your machine
+- If the package fails to build, fix your spec file accordingly
+
+## Done?
+- Git commit and push
+- Create a pull request
+
+## Automatic updates
+### Python
+Currently (2022-11-29) Terra uses Python for automatic updates for packages (ran in pipeline)
+- Create `chkupdate.py` inside the package folder.
+- See references from other `chkupdate.py` for other packages.
+  Feel free to copy and paste! (Make sure it works though)
+- Commit, push, pull request
+### Rhai
+[Andaman] 0.1.7 will support updating via `.rhai` packages.
+See the "book" (more like guide) for [Rhai](https://rhai.rs/book/).
+- Create `update.rhai` inside the package folder.
+- See references from other packages.
+  - WARN: Remember to add semicolons! (`;`)
+- Inside `anda.hcl`:
+```hcl
+project "pkg" {
+    rpm {
+        spec = "..."
+        update = ""
+    }
+}
+```
+- NOTE: Anda defaults the filename to `update.rhai`.
+  Set the empty string with the filename if it's not `update.rhai`
+
+[Andaman]: https://github.com/FyraLabs/anda/
+[RPM Packaging Guide]:  https://rpm-packaging-guide.github.io/
+[Spec file format]:     https://rpm-software-management.github.io/rpm/manual/spec.htm
