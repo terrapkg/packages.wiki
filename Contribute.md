@@ -64,7 +64,7 @@ In general, you should state the name and the latest version of the package firs
 - It is recommended to add `URL`
 - Add `Source0` or `Source1` or more.
   These preambles should link to a compressed file (preferably `tar`) and will be extracted during `%prep`
-  You should've had the link prepared during [[#preparation]] :3 
+  You should've had the link prepared during [#Preparation](#preparation) :3 
 - Add a new line `%prep`
   - The source file will be automatically downloaded and
     extracted with `%autosetup -n <root dir name in tar file>` inside `%prep`.
