@@ -1,7 +1,7 @@
 # Contributing to Terra Repository
 
 Thanks for contributing to Terra!
-Terra is specifically designed to be as *package-maintainer-friendly*as possible -- you
+Terra is specifically designed to be as *package-maintainer-friendly* as possible -- you
 don't need to know everything about the infrastructure to create a package for Terra!
 See the following guide for creating a new package yourself. Quick and easy.
 
