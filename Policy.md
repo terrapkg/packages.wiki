@@ -19,6 +19,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - Packages must follow our packaging guidelines, see our [contribution guide](https://github.com/terrapkg/packages/wiki/Contribute). When not specified, refer to [Fedora's packaging guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines).
 - Low-quality contributions will be declined at the team's discretion.
 - New submissions must have at least 2 approving reviewers from the Terra team.
+- Do not include work-in-progress code or untested patches. See https://do-not-ship.it/. 
 
 ## Maintenance
 - Anyone may make a PR to an already existing package, when doing so, please refer to the [submission policies](#Submission).
