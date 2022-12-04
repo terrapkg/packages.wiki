@@ -2,6 +2,10 @@ One of Terra's main focuses is package quality. Users should be able to install 
 
 ## Submission
 
+- Use common sense.
+- You must have the rights or permission to redistribute the packaged software. Besides that, there is no prohibition on proprietary licenses.
+- Submissions must be maintained. We will reject submissions of unmaintained software.
+- Submissions must not be malicious.
 - Submissions should not conflict with Fedora's own packages.
 - Submissions must include an auto-update script, updating the package spec to the latest released version, with an exception for nightly packages.
 - Nightly packages must always have a suffix of `-nightly`.
