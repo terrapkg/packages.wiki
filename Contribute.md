@@ -94,8 +94,9 @@ anda build -c anda-37-x86_64 anda/fonts/lovelyfonttype-fonts/pkg
 - If the package fails to build, fix your spec file accordingly
 
 ## Done?
+- Re-review our [packaging policies](https://github.com/terrapkg/packages/wiki/Policy)
 - Git commit and push
-- Create a pull request
+- Create a pull request and follow the template
 
 ## Automatic updates
 ### Python
