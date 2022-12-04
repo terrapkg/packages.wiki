@@ -1,1 +1,19 @@
-TODO
+# Policy
+
+One of Terra's main focuses is package quality. Users should be able to install software from Terra in confidence. Our policies reflect that.
+
+## Submission
+
+- Submissions should not conflict with Fedora's own packages.
+- Submissions must include an auto-update script, updating the package spec to the latest released version, with an exception for nightly packages.
+- Nightly packages must always have a suffix of `-nightly`.
+- Package sources must be put in their appropriate sub-directory.
+  - Go packages must be put in [go/](https://github.com/terrapkg/packages/tree/main/anda/go)
+  - Rust packages must be put in [rust/](https://github.com/terrapkg/packages/tree/main/anda/go)
+  - Library packages must be put in [lib/](https://github.com/terrapkg/packages/tree/main/anda/lib)
+  - Font packages must be put in [font/](https://github.com/terrapkg/packages/tree/main/anda/fonts)
+  - General CLI tools must be put in [tools/](https://github.com/terrapkg/packages/tree/main/anda/tools)
+  - Game packages must be put in [games/](https://github.com/terrapkg/packages/tree/main/anda/games)
+  - General GUI applications must be put in [apps/](https://github.com/terrapkg/packages/tree/main/anda/apps)
+  - Packages belonging to a certain desktop environment must be put in a sub-directory of [desktops/](https://github.com/terrapkg/packages/tree/main/anda/desktops)
+  - Packages that don't fit in any of the above categories may be put in [anda/](https://github.com/terrapkg/packages/tree/main/anda)
