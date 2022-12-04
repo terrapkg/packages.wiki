@@ -24,14 +24,18 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - Low-quality contributions will be declined at the team's discretion.
 - Submissions must have at least 2 approving reviewers from the Terra team.
 - Do not include work-in-progress code or untested patches. See https://do-not-ship.it/. 
+- Remember to add yourself to the [CODEOWNERS file](https://github.com/terrapkg/packages/tree/main/CODEOWNERS).
 
 ## Maintenance
 - Anyone may make a PR to an already existing package, when doing so, please refer to the [submission policies](#Submission).
 - Unmaintained packages may be removed at any time. Before doing so, we will create a GitHub issue to gauge community interest.
 - Terra will only support the latest version of Fedora, if a package doesn't build on the next version of Fedora, we might hold it back.
+- A review from the package's codeowner will be required before merging.
+- In the case that a package's codeowner is unable to maintain the package or is unresponsive, we will open an issue gauging community interest. The Terra team will elect a new codeowner.
+- If you would like to voluntarily resign your role of codeowner, please file a GitHub issue.
 
 ## Security
-Our security policy is documented in the [SECURITY.md](https://github.com/terrapkg/packages/blob/main/SECURITY.md) file.
+Our security policy is documented in the [SECURITY.md file](https://github.com/terrapkg/packages/blob/main/SECURITY.md).
 
 ## Naming
 Name the packages in the following order
