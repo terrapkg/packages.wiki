@@ -9,7 +9,6 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - Submissions must not be malicious.
 - Submissions should not conflict with Fedora's own packages.
 - Submissions must include an auto-update script, updating the package spec to the latest released version, with an exception for nightly packages.
-- Nightly packages must always have a suffix of `-nightly`.
 - Package sources must be put in their appropriate sub-directory.
   - Go packages must be put in [go/](https://github.com/terrapkg/packages/tree/main/anda/go)
   - Rust packages must be put in [rust/](https://github.com/terrapkg/packages/tree/main/anda/go)
@@ -33,3 +32,9 @@ One of Terra's main focuses is package quality. Users should be able to install 
 
 ## Security
 Our security policy is documented in the [SECURITY.md](https://github.com/terrapkg/packages/blob/main/SECURITY.md) file.
+
+## Naming
+Name the packages in the following order
+(that means nightly fonts should end with `-nightly-fonts`)
+- Nightly packages should end with `-nightly`.
+- Fonts should end with `-fonts`.
