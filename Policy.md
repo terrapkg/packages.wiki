@@ -4,7 +4,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
 
 - Use common sense.
 - When it comes to submissions, anything is fair game, assuming that our policies are followed. However, there is a mild exception for GUI applications.
-  - Please refrain from submitting applications that work perfectly fine as a Flatpak, unless you can justify it.
+  - Please refrain from submitting applications that work perfectly fine as a Flatpak, unless there is a technical or UX justification for it.
 - You must have the rights or permission to redistribute the packaged software. Besides that, there is no prohibition on proprietary licenses.
 - Submissions must be maintained. We will reject submissions of unmaintained software.
 - Submissions must not be malicious.
