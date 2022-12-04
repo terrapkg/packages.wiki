@@ -26,6 +26,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - Submissions must have at least 2 approving reviewers from the Terra team.
 - Do not include work-in-progress code or untested patches. See https://do-not-ship.it/. 
 - Remember to add yourself to the [CODEOWNERS file](https://github.com/terrapkg/packages/tree/main/CODEOWNERS).
+- Commits in a submission must be GPG signed with a GitHub verified key.
 
 ## Maintenance
 - Anyone may make a PR to an already existing package, when doing so, please refer to the [submission policies](#Submission).
