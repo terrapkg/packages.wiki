@@ -16,7 +16,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
   - Packages belonging to a certain desktop environment must be put in a sub-directory of [desktops/](https://github.com/terrapkg/packages/tree/main/anda/desktops)
   - Packages that don't fit in any of the above categories may be put in [other/](https://github.com/terrapkg/packages/tree/main/anda/other)
 - When submitting a pull request, follow the provided template.
-- Packages must follow our packaging guidelines, see [#Contribute](#contribute). When not specified, refer to [Fedora's packaging guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines).
+- Packages must follow our packaging guidelines, see our [contribution guide](https://github.com/terrapkg/packages/wiki/Contribute). When not specified, refer to [Fedora's packaging guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines).
 
 ## Security
 Our security policy is documented in the [SECURITY.md](https://github.com/terrapkg/packages/blob/main/SECURITY.md) file.
