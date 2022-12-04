@@ -95,6 +95,7 @@ anda build -c anda-37-x86_64 anda/fonts/lovelyfonttype-fonts/pkg
 
 ## Done?
 - Re-review our [packaging policies](https://github.com/terrapkg/packages/wiki/Policy)
+- Add your name and package to the [CODEOWNERS file](https://github.com/terrapkg/packages/blob/main/CODEOWNERS)
 - Git commit and push
 - Create a pull request and follow the template
 
