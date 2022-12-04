@@ -18,5 +18,10 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - When submitting a pull request, follow the provided template.
 - Packages must follow our packaging guidelines, see our [contribution guide](https://github.com/terrapkg/packages/wiki/Contribute). When not specified, refer to [Fedora's packaging guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines).
 
+## Maintenance
+- Anyone may make a PR to an already existing package, when doing so, please refer to the [submission policies](#Submission).
+- Unmaintained packages may be removed at any time. Before doing so, we will create a GitHub issue to gauge community interest.
+- Terra will only support the latest version of Fedora, if a package doesn't build on the next version of Fedora, we might hold it back.
+
 ## Security
 Our security policy is documented in the [SECURITY.md](https://github.com/terrapkg/packages/blob/main/SECURITY.md) file.
