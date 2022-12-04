@@ -13,6 +13,7 @@ Remember, it takes effort to create a package. If you ever need help, hop into
 ## Creating a package
 ### Before you begin...
 - Make sure the package name is not taken by other packages in Fedora repositories.
+- Review our [packaging policies](https://github.com/terrapkg/packages/wiki/Policy).
 
 ### Preparation
 - Install [Andaman] on your system and its mock configs
