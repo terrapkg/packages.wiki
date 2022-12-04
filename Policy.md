@@ -34,11 +34,11 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - In the case that a package's codeowner is unable to maintain the package or is unresponsive, we will open an issue gauging community interest. The Terra team will elect a new codeowner.
 - If you would like to voluntarily resign your role of codeowner, please file a GitHub issue.
 
-## Security
-Our security policy is documented in the [SECURITY.md file](https://github.com/terrapkg/packages/blob/main/SECURITY.md).
-
 ## Naming
 Name the packages in the following order
 (that means nightly fonts should end with `-nightly-fonts`)
 - Nightly packages should end with `-nightly`.
 - Fonts should end with `-fonts`.
+
+## Security
+Our security policy is documented in the [SECURITY.md file](https://github.com/terrapkg/packages/blob/main/SECURITY.md).
