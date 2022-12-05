@@ -23,7 +23,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - When submitting a pull request, follow the provided template.
 - Packages must follow our packaging guidelines, see our [contribution guide](https://github.com/terrapkg/packages/wiki/Contribute). When not specified, refer to [Fedora's packaging guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines).
 - Low-quality contributions will be declined at the team's discretion.
-- Submissions must have at least 2 approving reviewers from the Terra team.
+- Submissions must have at least 1 approving reviewers from the Terra team.
 - Do not include work-in-progress code or untested patches. See https://do-not-ship.it/. 
 - Remember to add yourself to the [CODEOWNERS file](https://github.com/terrapkg/packages/tree/main/CODEOWNERS).
 - Commits in a submission must be GPG signed with a GitHub verified key.
