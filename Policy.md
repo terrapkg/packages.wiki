@@ -12,7 +12,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - Submissions must include an auto-update script, updating the package spec to the latest released version, with an exception for nightly packages.
 - Package sources must be put in their appropriate sub-directory.
   - Go packages must be put in [go/](https://github.com/terrapkg/packages/tree/main/anda/go)
-  - Rust packages must be put in [rust/](https://github.com/terrapkg/packages/tree/main/anda/go)
+  - Rust packages must be put in [rust/](https://github.com/terrapkg/packages/tree/main/anda/rust)
   - Library packages must be put in [lib/](https://github.com/terrapkg/packages/tree/main/anda/lib)
   - Font packages must be put in [fonts/](https://github.com/terrapkg/packages/tree/main/anda/fonts)
   - General CLI tools must be put in [tools/](https://github.com/terrapkg/packages/tree/main/anda/tools)
