@@ -101,14 +101,7 @@ anda build -c anda-37-x86_64 anda/fonts/lovelyfonttype-fonts/pkg
 - Create a pull request and follow the template
 
 ## Automatic updates
-### Python
-Currently (2022-11-29) Terra uses Python for automatic updates for packages (ran in pipeline)
-- Create `chkupdate.py` inside the package folder.
-- See references from other `chkupdate.py` for other packages.
-  Feel free to copy and paste! (Make sure it works though)
-- Commit, push, pull request
-### Rhai
-[Andaman] 0.1.7 will support updating via `.rhai` packages.
+[Andaman] supports updating via `.rhai` packages.
 See the "book" (more like guide) for [Rhai](https://rhai.rs/book/).
 - Create `update.rhai` inside the package folder.
 - See references from other packages.
