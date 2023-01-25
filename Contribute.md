@@ -63,7 +63,7 @@ In general, you should state the name and the latest version of the package firs
 - State its dependencies with `Requires`
 - You will build the package. Add the `BulidRequires` packages for the build dependencies
   They are packages that you need during the build, but not for systems installing the package
-- It is recommended to add `URL`
+- Add `URL`.\
 - Add `Source0` or `Source1` or more.
   These preambles should link to a compressed file (preferably `tar`) and will be extracted during `%prep`
   You should've had the link prepared during [#Preparation](#preparation) :3 
@@ -106,17 +106,9 @@ See the "book" (more like guide) for [Rhai](https://rhai.rs/book/).
 - Create `update.rhai` inside the package folder.
 - See references from other packages.
   - WARN: Remember to add semicolons! (`;`)
-- Inside `anda.hcl`:
-```hcl
-project "pkg" {
-    rpm {
-        spec = "..."
-        update = ""
-    }
-}
-```
 - NOTE: Anda defaults the filename to `update.rhai`.
-  Set the empty string with the filename if it's not `update.rhai`
+  If it's not `update.rhai`, add a new entry inside `anda.hcl` `rpm {}`: `update = "path/to/update.rhai"`.
+- You also need to add `labels { nightly = "1" }` in anda.hcl for nightly packages.
 
 ## SRPM Macros
 We provide SPRM macros to ease packaging and better integrate into our workflow. Please use these macros over their counterparts when possible. 
