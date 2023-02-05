@@ -15,7 +15,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
   - Rust packages must be put in [rust/](https://github.com/terrapkg/packages/tree/main/anda/rust)
   - Library packages must be put in [lib/](https://github.com/terrapkg/packages/tree/main/anda/lib)
   - Font packages must be put in [fonts/](https://github.com/terrapkg/packages/tree/main/anda/fonts)
-  - General CLI tools must be put in [tools/](https://github.com/terrapkg/packages/tree/main/anda/tools)
+  - General utilities must be put in [tools/](https://github.com/terrapkg/packages/tree/main/anda/tools)
   - Game packages must be put in [games/](https://github.com/terrapkg/packages/tree/main/anda/games)
   - General GUI applications must be put in [apps/](https://github.com/terrapkg/packages/tree/main/anda/apps)
   - Packages belonging to a certain desktop environment must be put in a sub-directory of [desktops/](https://github.com/terrapkg/packages/tree/main/anda/desktops)
