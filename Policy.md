@@ -4,7 +4,15 @@ One of Terra's main focuses is package quality. Users should be able to install 
 
 - Use common sense.
 - When it comes to submissions, anything is fair game, assuming that our policies are followed. However, there is a mild exception for GUI applications.
-  - Please refrain from submitting applications that work perfectly fine as a Flatpak, unless there is a technical or UX justification for it.
+  - Please refrain from submitting applications that work perfectly fine as a Flatpak, unless there is a technical or UX justification for it. Examples of these exceptions are:
+    - Terminal Emulators, as they may be used by users who refrain from using Flatpaks.
+    - CLI/TUI applications, as Flatpaks under CLI introduce bad UX by requiring the user to call Flatpak, and then the RDNN of the app.
+    - Applications that may require the user to manually modify its data files regularly (Prism Launcher, other modded game launchers, etc).
+    - Applications that suffer major performance or technical issues due to sandboxing (IDEs, text editors, file managers, DAWs and other applications that rely on native plugin support like VSTs or LV2, etc).
+    - System components, such as background system services, device drivers or important system configuration tools.
+    - Libraries required to build or use the aforementioned packages.
+    - Other applications may be excluded as per user demand, at the team's discretion.
+
 - You must have the rights or permission to redistribute the packaged software. Besides that, there is no prohibition on proprietary licenses.
 - Submissions must be maintained. We will reject submissions of unmaintained software.
 - Submissions must not be malicious.
