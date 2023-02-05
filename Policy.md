@@ -9,7 +9,7 @@ One of Terra's main focuses is package quality. Users should be able to install 
 - Submissions must be maintained. We will reject submissions of unmaintained software.
 - Submissions must not be malicious.
 - Submissions should not conflict with Fedora's own packages.
-- Submissions must include an auto-update script, updating the package spec to the latest released version, with an exception for nightly packages.
+- Submissions *should* include an auto-update script, updating the package spec to the latest released version, with an exception for nightly packages.
 - Package sources must be put in their appropriate sub-directory.
   - Go packages must be put in [go/](https://github.com/terrapkg/packages/tree/main/anda/go)
   - Rust packages must be put in [rust/](https://github.com/terrapkg/packages/tree/main/anda/rust)
