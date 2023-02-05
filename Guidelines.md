@@ -8,7 +8,7 @@ All packages using interpreted languages follow the traditional Fedora guideline
 Dependencies must also be packaged separately if they are required for runtime.
 
 # Statically compiled languages
-As Terra does not specifically follow Fedora's reproducibility requirements, and we do not want large amounts of development library languages for them, packagers **should** vendor dependencies on build time.
+As Terra does not strictly follow Fedora's reproducibility requirements, and we do not want large amounts of development library languages for them, packagers **should** vendor dependencies on build time.
 
 Terra's mock sandbox has networking enabled, so builders can download the dependencies directly on build time.
 
