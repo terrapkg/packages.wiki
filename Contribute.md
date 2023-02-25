@@ -61,15 +61,40 @@ project pkg {
 #### Editing the Spec file
 > TIP: Check out other spec files for other packages for some examples ;)
 
-In general, you should state the name and the latest version of the package first.
-- Use `Release: %autorelease` unless you know what you are doing
-- The `License` field is required. If you don't know the license,
-  check its repository page for the license file,
-  or check other package repositories (such as the AUR) if it already exists there
-- State its dependencies with `Requires`
-- You will build the package. Add the `BulidRequires` packages for the build dependencies
-  They are packages that you need during the build, but not for systems installing the package
-- Add `URL`.\
+A generic spec file looks like this:
+```rpmspec
+Name:           pkgname
+Version:        1.2.3
+Release:        %autorelease
+Summary:        A package example
+URL:            https://example.com
+Source0:        https://github.com/some/repo/archive/%{version}.tar.gz
+License:        MIT
+BuildRequires:  some dependencies >= 3.2.1 another-dep
+Requires:       deps here
+
+%description
+This is a description of the package that literally does nothing.
+
+%prep
+%autosetup -n name-of-folder-after-source0-expansion
+echo "hai"
+
+%build
+echo "this will run when building pkg"
+
+%install
+echo "this will also run when building pkg but for installing it into %{buildroot} so that anda (mock) can package it"
+
+%files
+/usr/bin/pkgname-binary
+/path/to/more/files/*/package
+
+%changelog
+* Wed Jan 11 2006 your-username-here <your_email@idk.xyz>
+- Description on what you've done
+```
+
 - Add `Source0` or `Source1` or more.
   These preambles should link to a compressed file (preferably `tar`) and will be extracted during `%prep`
   You should've had the link prepared during [#Preparation](#preparation) :3 
@@ -80,16 +105,15 @@ In general, you should state the name and the latest version of the package firs
   - If it is not a tar archive, extract the file manually with a command.
     See `authy.spec` as an example (`unsquashfs`)
 - Inside `%build`, you might need to build the package.
-  `%meson` and `%cmake` is supported.
+  Macros like `%meson` and `%cmake` are supported.
   Check out `blackbox-terminal` or `prismlauncher`
   - if not, manually state the command
-- Copy, move, install files or add symlinks in `%install`
 - List out all the files to be included inside `%files`
   - Use `%doc` to state the README file (if it exists)
   - Use `%license` to state the COPYING or LICENSE file (if it exists)
   - TIP: If you are unsure about the files to install, run the build first.
     `mock` will show you the files not packaged but installed via an error
-- Add `%changelog` (message preferrably "Initial Package")
+- Add `%changelog` (message preferably "Initial Package")
 
 ## Building
 - Having anda installed, run the following command:
@@ -101,10 +125,8 @@ anda build -c anda-37-x86_64 anda/fonts/lovelyfonttype-fonts/pkg
 - If the package fails to build, fix your spec file accordingly
 
 ## Done?
-- Re-review our [packaging policies](https://github.com/terrapkg/packages/wiki/Policy)
-- Add your name and package to the [CODEOWNERS file](https://github.com/terrapkg/packages/blob/main/CODEOWNERS)
-- Git commit and push
-- Create a pull request and follow the template
+- Git commit and push; remember you must sign your commits!
+- Create a pull request that merges to the `main` branch
 
 ## Automatic updates
 [Andaman] supports updating via `.rhai` packages.
