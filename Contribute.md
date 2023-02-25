@@ -20,10 +20,16 @@ Remember, it takes effort to create a package. If you ever need help, hop into
 - Install [Andaman] on your system and its mock configs
   - `sudo dnf install anda anda-mock-configs` via Terra
   - anda is also available via rust crates.io
-- Find the source of the packages you are adding, preferably a URL to a `.tar.gz` archive
-  - multiple archives is ok
+- Use `rust2rpm` for **Rust** packages
+- Use `pyp2rpm` for **Python** packages
+- Use `go2rpm` for **Go** packages
+- else, find the source of the packages you are adding, preferably a URL to a `.tar.gz` archive
+  - multiple archives are ok
   - non `.tar.gz` archives are also ok, but might require additional build dependencies
-  - we also prefer archives from Github repositories. If not, other git repositories (Gitlab, Gitea, etc.) are ok
+  - we also prefer archives from git repositories
+> ℹ️ Prefer upstream that are not Github but provides an API for fetching latest version, such as Gitlab, crates.io, Pypi, etc.
+> This is because Github has an API rate-limit.
+
 
 ### Writing sources
 - After you've forked/cloned Terra (this repo),
@@ -41,7 +47,7 @@ Remember, it takes effort to create a package. If you ever need help, hop into
     This is a Fedora `mock` limitation.
 - Edit `anda.hcl`, which tells [Andaman] how to build the package:
 ```hcl
-project "pkg" {
+project pkg {
     rpm {
         spec = "<packagename>.spec"
     }
