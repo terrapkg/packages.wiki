@@ -51,4 +51,4 @@ Name the packages in the following order
 - Fonts should end with `-fonts`.
 
 ## Security
-Our security policy is documented in the [SECURITY.md file](https://github.com/terrapkg/packages/blob/main/SECURITY.md).
+Our security policy is documented in the [SECURITY.md file](https://github.com/terrapkg/packages/blob/f39/SECURITY.md).
